@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "318302130027",
+    "project_id": "alertavecinal-c2069",
+    "storage_bucket": "alertavecinal-c2069.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318302130027:android:1a3442d98b1b9faedac62e",
+        "android_client_info": {
+          "package_name": "com.example.alertavecinal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAocA5O91rjTq88LkpT5Djib7vk4ji4Scg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
